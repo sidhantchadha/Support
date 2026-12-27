@@ -1,81 +1,41 @@
 # Klyria Privacy Policy
 
-**Last Updated:** October 2025  
+Updated December 27, 2026
 
----
+Klyria is a clipboard manager for iPhone and iPad. You can use the app without creating a Klyria account. The developer does not receive your clipboard history through the app. Klyria has no advertising SDKs, third-party analytics or cross-app tracking.
 
-## 1. Overview
-Klyria is a privacy-first clipboard manager designed to help you securely save, search, and organize your copied text and images — all directly on your device.  
-We do **not** collect, sell, or share any personal information. Your clipboard history and preferences remain entirely private to you.
+## Saving and using clips
 
----
+You choose what to save through Paste, the photo picker, the share sheet, a Shortcut or an explicit keyboard import. Optional foreground capture saves new clipboard text while Klyria is active and unlocked. It starts off on new installations. You can stop it in Settings. iOS may ask for permission to paste. Turning capture off stops future automatic saves and leaves previously saved clips in place.
 
-## 2. Data We Do Not Collect
-- ❌ We do **not** collect your name, email address, Apple ID, or any personal identifiers.  
-- ❌ We do **not** track your usage, behavior, or clipboard content.  
-- ❌ We do **not** serve ads or share data with third parties.
+Klyria uses local rules to recognize possible codes and other sensitive text. These checks can miss secrets or flag ordinary numbers. Check your clips before saving, copying, sharing, syncing or exporting them. Avoid using a clipboard manager to store passwords or verification codes.
 
----
+Copying places content on the system clipboard, where other apps and devices may have access under your system settings. Sharing sends the selected content to the destination you choose. Inserting with the keyboard sends text to the active field in the receiving app.
 
-## 3. Data Stored on Your Device
-All clipboard data, preferences, and settings are stored **locally on your iPhone or iPad**.  
-If you delete the app, all stored clips and data are permanently erased.
+## Storage and access
 
----
+Clip contents are encrypted locally with a device key held in Keychain. Local metadata includes identifiers, dates, content type, pin status and information used to recognize duplicates. Preferences and purchase status are stored separately. The app and its extensions use a shared container and Keychain access for their functions.
 
-## 4. iCloud Sync (Pro Feature)
-If you enable **iCloud Sync**, your clips are securely stored in your private iCloud account using **Apple’s CloudKit** framework.  
+In version 1.1, Paste Sets store encrypted labels and references to library clips. A template can retain a link to an existing clip if you choose to reuse its value. Active progress expires after 15 minutes without a step change and is cleared when next checked. Templates and active progress are excluded from Klyria’s iCloud clip sync. Encrypted exports may include templates, but exclude active progress.
 
-- Your data is **end-to-end encrypted** and isolated from other users.  
-- Klyria **cannot access** or view your synced data — only you can.  
-- This data counts toward your personal iCloud storage quota, not Klyria’s.  
+App lock uses Apple’s device authentication, which may include Face ID, Touch ID or your device passcode. Klyria receives the authentication result and does not receive your biometric template or passcode. Version 1.1 disables private keyboard and Shortcut actions and saving from the share extension while app lock is enabled. Its widgets show shortcuts without clip content. The system controls when it replaces previously rendered widgets.
 
-You can disable iCloud Sync at any time in the app’s settings.
+## Optional keyboard
 
----
+Version 1.1 supports basic typing without Full Access. The system’s Full Access permission allows a keyboard to access a network and update shared data. Klyria’s keyboard uses the shared library to display eligible recent and pinned text, import text you request and update your position in a set. It does not log keystrokes or send them to a server. You can disable Full Access or remove the keyboard in iOS Settings.
 
-## 5. Face ID / Touch ID
-Klyria may use biometric authentication (Face ID or Touch ID) to lock or unlock access to your saved clips.  
-This authentication occurs **entirely on your device** via Apple’s Secure Enclave.  
-We do **not** collect or store any biometric information.
+## iCloud and purchases
 
----
+If you enable Pro sync, Klyria sends clip contents and associated metadata to your private iCloud database using Apple’s CloudKit. Metadata includes identifiers, dates, content types, pin states and deletion markers. Apple’s protections depend on the type of information and your account settings. See [Apple’s iCloud data security overview](https://support.apple.com/en-us/102651). Older versions may have saved records in a separate area of the same private database.
 
-## 6. In-App Purchases
-Klyria offers optional in-app purchases (subscriptions or lifetime unlock).  
-All transactions are processed securely through **Apple’s App Store**.  
-Klyria does not collect, store, or process any payment information.
+Apple processes subscriptions and lifetime purchases. Klyria checks verified purchase information through StoreKit and caches entitlement status locally. The developer does not receive your payment card details through Klyria.
 
----
+## Retention and deletion
 
-## 7. App Extensions
-Klyria includes optional extensions such as:
-- **Share Sheet Extension** — to save clips from Safari, Photos, and other apps.  
-- **Custom Keyboard** — to paste clips conveniently into any app.  
+Clips remain available until you remove them. Deleting an individual synced clip can propagate to other devices when sync runs. Klyria can retain a deletion marker to prevent an old copy from returning. Turning off sync does not erase existing iCloud records.
 
-These extensions only access the content you explicitly choose to share at the moment of use.
+In version 1.1, open Settings and choose **Erase data safely** to erase this device’s library, templates and progress or to request deletion of the associated iCloud records as well. Use the original iCloud account and retry if the app reports an incomplete cloud erase. Update other devices first. Offline devices and older versions can retain or restore copies. Removing the app alone does not guarantee deletion from iCloud, backups, other devices, the clipboard, receiving apps or exported files. Manage those copies separately. Erasing the library does not cancel an Apple subscription.
 
----
+## Support and changes
 
-## 8. Children’s Privacy
-Klyria is intended for general audiences and does not knowingly collect information from children under 13.
-
----
-
-## 9. Contact
-If you have any questions or privacy concerns, please contact:  
-📧 **sidhantchadha@live.com**
-
----
-
-## 10. Changes to This Policy
-We may update this Privacy Policy from time to time. Updates will appear on this page with a revised “Last Updated” date.
-
----
-
-### ✅ Summary
-- 100% on-device storage  
-- End-to-end encrypted iCloud sync  
-- No analytics, ads, or tracking  
-- No external servers  
-- No personal data collection
+If you choose to email [sidhantchadha@live.com](mailto:sidhantchadha@live.com), the recipient receives your email address and whatever information you include to respond to your request. The optional feedback draft includes the app and operating system versions. You can edit it before sending. Please omit private clips, passwords and codes. Klyria is intended for a general audience. The developer does not knowingly collect personal information from children under 13. Updates to this policy will appear here with a revised date.

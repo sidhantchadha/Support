@@ -1,159 +1,52 @@
 # Klyria Support
 
-Welcome to Klyria support! We're here to help you get the most out of your secure clipboard manager.
+[Get Klyria on the App Store](https://apps.apple.com/us/app/klyria/id6753103565) · [Email support](mailto:sidhantchadha@live.com) · [Privacy policy](https://github.com/sidhantchadha/Support/blob/main/Privacy-Policy.md)
 
-## Contact
+**Version 1.1** for iPhone and iPad requires iOS or iPadOS 17.6 or later.
 
-**Email Support:** [sidhantchadha@live.com](mailto:sidhantchadha@live.com)
+## Save your first clip
 
-## Frequently Asked Questions
+Copy a short piece of text. Open Klyria, tap **Save clip**, then use **Paste**. Tap the saved row to copy it again. You can also choose a photo, or share a link, text or an image to Klyria from another app. On an empty library, **Try a sample** walks through a four-field report without reading the clipboard.
 
-### Getting Started
+**Why didn’t Klyria save something I copied in another app?** Automatic text capture is off by default. If you turn on **Settings → Capture while app is open**, it checks for new text only while Klyria is active and unlocked. It does not monitor the clipboard in the background. Tap **Stop capture** in the library to stop. Save images manually. Duplicate detection and possible-code protection can also prevent a save.
 
-**Q: How do I start capturing clipboard items?**
-A: Klyria automatically saves items when you copy them. You can also use the Share Sheet extension or the Klyria keyboard to save items directly.
+**Why did it ask about a number?** A year or ZIP code can look like a verification code. If you recognize the value and it is safe, choose **Save once**. Avoid storing passwords or sign-in codes. Recognition can make mistakes.
 
-**Q: Where is my clipboard data stored?**
-A: All clipboard data is encrypted and stored locally on your device. With Klyria Pro, you can optionally enable iCloud sync to access your clips across all your devices.
+## Find and reuse clips
 
-**Q: Is my data secure?**
-A: Yes. Klyria uses end-to-end encryption (ChaChaPoly) to protect all your clipboard data. Your clips are encrypted before they leave memory, and only you can decrypt them.
+Search for words from a saved text clip, or filter by date, type or pin status. Pin frequently used items to keep them near the top. Swipe left to share or delete a clip.
 
-### Features
+- **One combined result** — Tap **Select**, choose clips in order and tap **Combine**. Check the preview, reorder items or change the text separator, then copy or save. Combine images separately from text. If an image stack is too large, try fewer images.
+- **Several form fields** — Select two or more text clips and tap **Paste separately**. Change field labels or order, then tap **Start set**. Copy a step, paste it into the receiving app and return. **Done** closes the sheet. **Resume** returns to your place. **End** stops the run. A run expires after 15 minutes without a step change.
+- **Interrupted insertion** — Check the destination before retrying. **Back** moves the cursor in Klyria and does not undo text in another app. Replace or skip an unavailable clip. Klyria cannot confirm whether a receiving app saved a value.
+- **Reusable templates** — With Pro, give your set a name and save its structure. Values start fresh unless you select **Reuse this value next time**. Templates stay on the device and are included in password-protected exports.
 
-**Q: What's the difference between Free and Pro?**
-A:
-- **Free:** 30 clip limit, end-to-end encryption, text & image support, search
-- **Pro:** Unlimited clips, iCloud sync, encrypted archive/import, priority support
+## Keyboard, lock and widgets
 
-**Q: How do I enable biometric authentication?**
-A: Go to Settings → Security → Enable Face ID/Touch ID lock.
+Add Klyria under **iOS Settings → General → Keyboard → Keyboards → Add New Keyboard**. Use the globe to switch keyboards. Basic typing works offline without Full Access. For Recent, Pins, clipboard import and Set, the keyboard needs Full Access and Klyria app lock must be off. Full Access allows network access under iOS. Klyria’s keyboard works offline and uses shared storage to update clips and set progress.
 
-**Q: Can I save images?**
-A: Yes! Klyria supports both text and images. Simply copy an image and it will be saved to your clipboard history.
+If you prefer to keep app lock on, use Copy in the unlocked app and paste with the system keyboard. Secure fields and some apps disallow custom keyboards. Respect any restrictions on managed devices.
 
-**Q: How do I search my clipboard history?**
-A: Use the search bar at the top of the main screen. Klyria searches through all your saved text clips instantly.
+**Lock Klyria** uses device authentication. While enabled, it blocks library actions from the keyboard, Share extension and Shortcuts. Version 1.1 widgets show shortcuts instead of saved text. iOS controls when a previously displayed widget refreshes.
 
-### Clipboard Capture
+## Plans, purchases and recovery
 
-**Q: Why aren't my clips being saved automatically?**
-A: Check Settings → Clipboard Capture → "Capture while app is open" is enabled. By default, Klyria only captures when the app is in the foreground for privacy.
+The free library accepts up to 30 clips and supports search, pins, Combine and one-off Paste Sets. Pro adds unlimited saves, named templates, optional iCloud clip sync and encrypted exports and restores. Choose monthly, yearly or lifetime access. Check current prices in the app. If a subscription expires, existing clips remain readable.
 
-**Q: Can I prevent duplicate clips?**
-A: Yes. Go to Settings → Clipboard Capture → Enable "De-duplicate identical clips."
+- Use **Restore Purchases** with the same Apple Account you used to buy Pro.
+- Manage renewals in [Apple subscriptions](https://apps.apple.com/account/subscriptions). Uninstalling the app or erasing your library does not cancel a subscription. Apple handles [refund requests](https://reportaproblem.apple.com/).
+- Before changing devices, open **Settings → Export Archive**. Save the file somewhere safe and keep the password separately. Use **Import Archive** on the destination device. An archive password cannot be recovered by support. Live paste progress is excluded.
 
-**Q: Why aren't my OTP codes being saved?**
-A: For security, OTP codes are blocked by default. You can enable saving them in Settings → Clipboard Capture → "Save OTP codes" (not recommended).
+## iCloud and deleting data
 
-### iCloud Sync (Pro)
+Sync is optional. Update your devices first, then use the same Apple Account and enable **iCloud Sync** in Klyria Settings on each device. If you previously used version 1.0, review the older records before importing. Older copies can include items you had deleted. Review conflicting copies before removing anything.
 
-**Q: How do I enable iCloud sync?**
-A: Go to Settings → iCloud Sync → Enable sync. Make sure you're signed into iCloud on all your devices.
+If changes remain pending, check connectivity, iCloud storage and access, Pro status and the account on each device. Reopen Klyria and retry sync. Avoid reinstalling the app or erasing the library to fix a sync error.
 
-**Q: My clips aren't syncing between devices.**
-A:
-1. Ensure you're signed into the same iCloud account on all devices
-2. Check that iCloud Drive is enabled in iOS Settings
-3. Verify Klyria has permission to use iCloud in iOS Settings → Klyria
-4. Check your internet connection
+Clip contents are encrypted locally. Optional sync uses Apple’s private CloudKit database. Syncing, exporting, sharing and copying can leave copies outside the app.
 
-**Q: How do I know if sync is working?**
-A: Look for the sync status indicator in Settings → iCloud Sync. It will show "Synced" when up to date.
+For a full wipe, open **Settings → Erase data safely**. Choose local removal or the device and iCloud option. If cloud removal is incomplete, retry using the original Apple Account. Turning sync off leaves cloud records intact. Check other devices, exported archives, backups and the system clipboard separately.
 
-### Archive & Export (Pro)
+## Still need help?
 
-**Q: How do I export my clipboard history?**
-A: Go to Settings → Export Archive → Choose a password → Save the .klyria file.
-
-**Q: How do I import an archive?**
-A: Go to Settings → Import Archive → Select your .klyria file → Enter the password.
-
-**Q: Can I transfer my data to a new device?**
-A: Yes! Export an encrypted archive, transfer the .klyria file to your new device, and import it. Archives are cross-device compatible.
-
-**Q: I forgot my archive password. Can you recover it?**
-A: No. Archive passwords use PBKDF2 key derivation and cannot be recovered. This ensures your data remains secure even if the archive file is compromised.
-
-### Subscription & Billing
-
-**Q: How do I subscribe to Klyria Pro?**
-A: Tap the "Upgrade to Pro" button in Settings or on the paywall screen. Choose monthly, yearly, or lifetime.
-
-**Q: How do I cancel my subscription?**
-A: Subscriptions are managed through Apple:
-1. Open iOS Settings → Your Name → Subscriptions
-2. Select Klyria
-3. Tap "Cancel Subscription"
-
-**Q: How do I restore my purchase on a new device?**
-A: Go to Settings → Restore Purchases. Make sure you're signed into the same Apple ID.
-
-**Q: Do you offer refunds?**
-A: Refunds are handled by Apple. Contact Apple Support or request a refund through reportaproblem.apple.com.
-
-### Troubleshooting
-
-**Q: The app is crashing or freezing.**
-A:
-1. Force quit the app and restart it
-2. Restart your device
-3. Update to the latest version of Klyria
-4. If the issue persists, contact support at sidhantchadha@live.com
-
-**Q: I can't delete a clip.**
-A: Swipe left on the clip and tap Delete, or tap the clip and use the delete option.
-
-**Q: The keyboard extension isn't working.**
-A:
-1. Go to iOS Settings → General → Keyboard → Keyboards
-2. Verify Klyria Keyboard is added
-3. Enable "Allow Full Access" for paste functionality
-4. Try removing and re-adding the keyboard
-
-**Q: Widgets aren't showing my clips.**
-A:
-1. Long press the widget → Edit Widget
-2. Verify Klyria has permission to access your data
-3. Try removing and re-adding the widget
-
-### Privacy & Security
-
-**Q: Do you collect any data?**
-A: No. Klyria does not collect, store, or transmit any user data to external servers. All data stays on your device (or in your private iCloud if sync is enabled).
-
-**Q: Can you see my clipboard data?**
-A: No. All data is encrypted end-to-end on your device. We have no access to your clipboard history.
-
-**Q: What encryption does Klyria use?**
-A: Klyria uses ChaChaPoly (ChaCha20-Poly1305) for authenticated encryption and HMAC-SHA256 for content fingerprinting.
-
-**Q: Is iCloud sync secure?**
-A: Yes. Clips are encrypted before being uploaded to iCloud. Apple cannot decrypt your data, and neither can we.
-
-## Still Need Help?
-
-Email us at [sidhantchadha@live.com](mailto:sidhantchadha@live.com)
-
-**Pro users receive priority support responses within 24 hours.**
-
-When contacting support, please include:
-- Device model and iOS version
-- Steps to reproduce any issues
-- Screenshots if applicable
-
-## Feature Requests
-
-Have an idea to make Klyria better? Email your suggestions to [sidhantchadha@live.com](mailto:sidhantchadha@live.com)
-
-## Version Information
-
-- **Current Version:** 1.0.0
-- **Minimum iOS:** 16.4
-- **Supported Devices:** iPhone, iPad
-
----
-
-**Last Updated:** October 2025
-
-© 2025 Klyria. All rights reserved.
+Email [sidhantchadha@live.com](mailto:sidhantchadha@live.com) with the device model, OS and app versions, and steps to reproduce the issue. Remove personal clips, passwords and codes from messages and screenshots. Pro users receive priority support responses within 24 hours. Feature suggestions are welcome at the same address.
